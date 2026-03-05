@@ -1,0 +1,16 @@
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',sans-serif;}
+button:focus,select:focus,input:focus{outline:none;}
+@keyframes mIn{from{opacity:0;transform:scale(0.97)}to{opacity:1;transform:scale(1)}}
+@keyframes fIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@keyframes bounce{0%,100%{transform:scale(1)}20%{transform:scale(0.93)}50%{transform:scale(1.04)}70%{transform:scale(0.98)}}
+.btn-bounce:active{animation:bounce 0.35s ease;}
+@media print{.np{display:none!important}}
+@media print{
+  .report-page { page-break-after: always; }
+  .report-page:last-child { page-break-after: avoid; }
+  body { background: white !important; }
+}
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:#f0f1f3}
+::-webkit-scrollbar-thumb{background:#c0c3c8;border-radius:3px}
